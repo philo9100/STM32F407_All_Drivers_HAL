@@ -1,0 +1,34 @@
+#ifndef DRIVER_MPU6050_READ_TEST_H
+#define DRIVER_MPU6050_READ_TEST_H
+
+#include "driver_mpu6050_interface.h"
+
+#ifdef __cplusplus
+extern "C"{
+#endif
+
+/**
+ * @addtogroup mpu6050_test_driver
+ * @{
+ */
+
+/**
+ * @brief     read test
+ * @param[in] addr is the iic device address
+ * @param[in] times is the test times
+ * @return    status code
+ *            - 0 success
+ *            - 1 test failed
+ * @note      none
+ */
+uint8_t mpu6050_read_test(mpu6050_address_t addr, uint32_t times);
+
+/**
+ * @}
+ */
+
+#ifdef __cplusplus
+}
+#endif
+
+#endif

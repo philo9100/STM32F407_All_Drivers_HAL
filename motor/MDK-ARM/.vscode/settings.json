@@ -1,0 +1,8 @@
+{
+    "files.associations": {
+        "driver_sg90.h": "c",
+        "driver_28byj48_motor.h": "c",
+        "driver_delay.h": "c",
+        "tim.h": "c"
+    }
+}
